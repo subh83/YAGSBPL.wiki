@@ -21,8 +21,8 @@
 <td width='45%' align='center'><a href="http://www.subhrajit.net/files/Projects-IT/Cpp-Libraries/yagsbpl/yagsbpl1.png"><img src="http://www.subhrajit.net/files/Projects-IT/Cpp-Libraries/yagsbpl/yagsbpl1.png" width='80%' /></a></td>
 <td width='45%' align='center'><a href="http://www.subhrajit.net/files/Projects-IT/Cpp-Libraries/yagsbpl/yagsbpl2.png"><img src="http://www.subhrajit.net/files/Projects-IT/Cpp-Libraries/yagsbpl/yagsbpl2.png" width='85%' /></a></td>
 </tr><tr>
-<td width='45%' align='center'>_<div>*1.* A class describing the node/vertex type and</div><div>functions describing graph structure are defined</div>_</td>
-<td width='45%' align='center'>_<div>*2.* Initialization of graph, execution of search,</div><div>and reading the result done in the main function</div>_</td>
+<td width='45%' align='center'>_<div>*1.* A class describing the node/vertex type and functions describing graph structure are defined</div>_</td>
+<td width='45%' align='center'>_<div>*2.* Initialization of graph, execution of search, and reading the result done in the main function</div>_</td>
 </tr></table>
 
 

@@ -6,8 +6,8 @@
 "Yet Another Graph-Search Based Planning Library (YAGSBPL)" is a fast, efficient and easy-to-use graph construction and search (using algorithms like A-star, Dijkstra's, etc.) library written in C++, designed specifically for searching medium to large scale graphs for optimal paths.
 
 *Quick start:*
- * Download the latest library (v2.1): [http://yagsbpl.googlecode.com/files/yagsbpl-v2.1.zip yagsbpl-v2.1.zip].
- * Download the basic example programs and follow instructions in README file: [http://yagsbpl.googlecode.com/files/yagsbpl-2.x_basic-examples.zip yagsbpl-2.x_basic-examples.zip].
+ * Download the library (v2.1).
+ * Download the basic example programs and follow instructions in README file in the 'test_yagsbpl-2.0' folder.
  * Read the detailed documentation at http://goo.gl/q7WGE 
 
 
@@ -67,5 +67,3 @@ Bibtex entry: <font size=1>
 </font>
 
 ----
-
-<font color="green">_*Upcoming release:*</font> Planned release of v3.0 some time in mid/late 2013. Besides complete re-structuring and modularization of the code for greater flexibility and ease of development, there will be bug fixes, improved performance (with significant attention on code optimization), extensive support for multi-thread applications, and backward compatibility with v2.0. This will be accompanied by a more friendly documentation/tutorial._
